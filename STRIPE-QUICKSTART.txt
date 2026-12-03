@@ -1,0 +1,186 @@
+╔════════════════════════════════════════════════════════════╗
+║                                                            ║
+║          STRIPE DONATION SETUP - QUICK GUIDE               ║
+║          (Complete guide in STRIPE-SETUP.md)               ║
+║                                                            ║
+╚════════════════════════════════════════════════════════════╝
+
+🎯 GOAL: Accept donations via Stripe on your community page
+
+⏱️  TIME: 10-15 minutes
+💰 COST: Free setup (2.9% + $0.30 per transaction)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📋 5-STEP SETUP:
+
+STEP 1: Log into Stripe
+   → https://dashboard.stripe.com
+   → Make sure you're in LIVE mode (not Test mode)
+
+STEP 2: Create Product
+   → Click "Products" (left sidebar)
+   → Click "+ Add Product"
+   → Name: Community Service Donation
+   → Pricing: One time
+   → ✅ Check "Customer chooses price"
+   → Set minimum: $10
+   → Click "Save product"
+
+STEP 3: Create Payment Link
+   → Click "Create payment link" button
+   → Add suggested amounts: $50, $100, $150, $300
+   → Customize thank-you message
+   → Click "Create link"
+
+STEP 4: Copy Your Link
+   → Stripe gives you a URL like:
+     https://buy.stripe.com/XXXXXXXXXXXXX
+   → COPY THIS ENTIRE URL
+
+STEP 5: Add to Website
+   → Open: community.html (in text editor)
+   → Find line ~230:
+     <a href="#" id="stripeDonatBtn"
+   
+   → Replace href="#" with your Stripe link:
+     <a href="https://buy.stripe.com/YOUR_LINK" id="stripeDonatBtn"
+   
+   → Save file
+   → Upload to website
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✅ DONE! Test by:
+   1. Opening community.html in browser
+   2. Scroll to donation section
+   3. Click "Donate Securely with Stripe"
+   4. Should open your Stripe payment page
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+💡 WHAT YOU GET:
+
+✓ Accept credit/debit cards
+✓ Apple Pay & Google Pay support
+✓ Automatic email receipts to donors
+✓ You get instant notifications
+✓ Track all donations in Stripe dashboard
+✓ Export for tax records
+✓ Mobile-friendly checkout
+✓ Secure & PCI compliant
+✓ Professional branding
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📊 FEES:
+
+Domestic cards: 2.9% + $0.30 per transaction
+
+Examples:
+• $50 donation → You receive: $48.25
+• $100 donation → You receive: $96.80
+• $300 donation → You receive: $291.00
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🔔 GET NOTIFIED:
+
+In Stripe Dashboard:
+   → Settings → Notifications
+   → Add your email under "Successful payments"
+   → You'll get instant alerts for every donation!
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🎨 CUSTOMIZE BRANDING (Optional):
+
+In Stripe Dashboard:
+   → Settings → Branding
+   → Upload your logo
+   → Set colors to match website:
+     • Primary: #1e3a5f (navy blue)
+   → Save changes
+
+Now Stripe checkout matches your website!
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🧪 TEST BEFORE GOING LIVE:
+
+1. Toggle Stripe to "Test mode"
+2. Create test payment link
+3. Use test card: 4242 4242 4242 4242
+4. When working, switch to "Live mode"
+5. Create real payment link
+6. Update website
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📞 YOUR WEBSITE ALSO OFFERS:
+
+(No setup needed - already included!)
+
+1. 🏦 Zelle - No fees!
+   → info@nzhomeimprovements.com
+   → (562) 685-1969
+
+2. 📞 Phone donations
+   → Call: (562) 685-1969
+
+3. 📧 Check by mail
+   → Contact for address
+
+4. 🛠️ Material donations
+   → Building supplies, tools
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🆘 NEED HELP?
+
+Stripe Support:
+   • Phone: 1-888-926-2289
+   • Help: https://support.stripe.com
+   • Chat: Available in dashboard
+
+Detailed Guide:
+   • Open: STRIPE-SETUP.md
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📱 DONATION FLOW FOR DONORS:
+
+1. Visit your community page
+2. Select amount ($50, $100, $150, $300, or custom)
+3. Click "Donate Securely with Stripe"
+4. Stripe checkout opens (new tab)
+5. Enter card details
+6. Submit payment
+7. See thank-you message
+8. Receive email receipt instantly
+9. You get notified!
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✅ CHECKLIST:
+
+□ Log into Stripe Dashboard
+□ Create "Donation" product
+□ Enable "Customer chooses price"
+□ Create payment link
+□ Copy payment link URL
+□ Open community.html in text editor
+□ Replace href="#" with Stripe link (line ~230)
+□ Save file
+□ Test in browser
+□ Upload to website
+□ Done! 🎉
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+That's it! You're ready to accept donations! 🎉
+
+For detailed instructions, screenshots, and troubleshooting:
+→ Open STRIPE-SETUP.md
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
