@@ -238,3 +238,14 @@ if (phoneInput) {
 
 // Log page load for analytics (you can integrate Google Analytics here)
 console.log('NZ Home Improvement website loaded successfully');
+
+// Before / After comparison sliders
+document.querySelectorAll('.ba-slider').forEach(function(slider) {
+    const range = slider.querySelector('.ba-range');
+    if (!range) return;
+    const update = function() {
+        slider.style.setProperty('--pos', range.value + '%');
+    };
+    range.addEventListener('input', update);
+    update();
+});

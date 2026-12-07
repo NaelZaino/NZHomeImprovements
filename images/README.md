@@ -1,5 +1,32 @@
 # Images Folder
 
+## ⭐ Before & After Photos (Home page + Services page)
+
+The home page service cards and every section of the Services page show a
+drag-to-compare **Before / After slider**. They currently use branded
+placeholder images. To show your real work, just **replace these files with
+your own photos, keeping the exact same file names**:
+
+| Service | Before photo | After photo |
+|---|---|---|
+| Kitchen Remodeling | `before-after/kitchen-before.jpg` | `before-after/kitchen-after.jpg` |
+| Bathroom Remodeling | `before-after/bathroom-before.jpg` | `before-after/bathroom-after.jpg` |
+| Interior Painting | `before-after/painting-before.jpg` | `before-after/painting-after.jpg` |
+| Flooring Installation | `before-after/flooring-before.jpg` | `before-after/flooring-after.jpg` |
+| Home Renovations | `before-after/renovations-before.jpg` | `before-after/renovations-after.jpg` |
+| General Repairs | `before-after/repairs-before.jpg` | `before-after/repairs-after.jpg` |
+
+Tips for great before/after shots:
+- Take both photos **from the same spot, same angle, same zoom** (landscape / horizontal).
+- Use **1200 x 800 px** (3:2 ratio) JPGs, compressed to under ~300 KB each.
+- Turn on the room lights and open blinds for both shots.
+
+## Logo files (`logo/`)
+- `nz-logo-header.png` – logo used in the top navigation bar
+- `favicon.png` / `apple-touch-icon.png` – browser tab and phone home-screen icons
+
+---
+
 Place your project photos in this folder.
 
 ## 📸 Recommended Image Guidelines
