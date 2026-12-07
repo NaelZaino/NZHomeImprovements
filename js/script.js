@@ -249,3 +249,64 @@ document.querySelectorAll('.ba-slider').forEach(function(slider) {
     range.addEventListener('input', update);
     update();
 });
+
+// Home hero: blueprint-to-reality crossfade animation
+(function() {
+    const a = document.getElementById('heroSceneA');
+    const b = document.getElementById('heroSceneB');
+    const btn = document.getElementById('heroAnimToggle');
+    if (!a || !b || !btn) return;
+
+    const frames = [1, 2, 3, 4, 5, 6, 7, 8, 9].map(n => 'images/hero/blueprint-' + n + '.jpg');
+    const last = frames.length - 1;
+    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const duration = 8000;
+    // Time (ms) each frame starts; the final finished room holds, then fades back to the blueprint
+    const stops = [0, 550, 1100, 1650, 2200, 2750, 3300, 3850, 4400, 6500, 8000];
+    let elapsed = 0, prev = null, raf = 0, running = false;
+
+    const images = frames.map(src => { const im = new Image(); im.src = src; return im; });
+
+    function render(t) {
+        let k = 0;
+        while (k < stops.length - 2 && t >= stops[k + 1]) k++;
+        const from = Math.min(k, last);
+        const to = k < last ? k + 1 : (k === last ? last : 0);
+        let u = (t - stops[k]) / (stops[k + 1] - stops[k]);
+        u = u * u * (3 - 2 * u);
+        if (a.getAttribute('src') !== frames[from]) a.src = frames[from];
+        if (b.getAttribute('src') !== frames[to]) b.src = frames[to];
+        b.style.opacity = u;
+    }
+
+    function tick(now) {
+        if (!running) return;
+        if (prev !== null) elapsed = (elapsed + now - prev) % duration;
+        prev = now;
+        render(elapsed);
+        raf = requestAnimationFrame(tick);
+    }
+
+    function play() {
+        if (running) return;
+        running = true;
+        prev = null;
+        btn.textContent = 'Pause animation';
+        raf = requestAnimationFrame(tick);
+    }
+
+    function pause() {
+        running = false;
+        cancelAnimationFrame(raf);
+        btn.textContent = 'Play animation';
+    }
+
+    btn.addEventListener('click', () => running ? pause() : play());
+
+    if (reduced) {
+        a.src = frames[last];
+        pause();
+        return;
+    }
+    Promise.all(images.map(im => im.decode().catch(() => {}))).then(play);
+})();
