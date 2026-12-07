@@ -1572,3 +1572,19 @@ section {
 .service-detail-image .ba-slider {
     aspect-ratio: 4 / 3;
 }
+
+/* Note shown on the illustrative (AI-generated) sample photos.
+   Delete this rule once the sliders show photos of your own projects. */
+.ba-slider::after {
+    content: 'Sample image';
+    position: absolute;
+    right: 10px;
+    bottom: 10px;
+    z-index: 2;
+    padding: 2px 8px;
+    border-radius: 4px;
+    background: rgba(11, 42, 74, 0.7);
+    color: #ffffff;
+    font-size: 0.7rem;
+    pointer-events: none;
+}

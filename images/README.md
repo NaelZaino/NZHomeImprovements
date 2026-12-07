@@ -3,8 +3,8 @@
 ## ⭐ Before & After Photos (Home page + Services page)
 
 The home page service cards and every section of the Services page show a
-drag-to-compare **Before / After slider**. They currently use branded
-placeholder images. To show your real work, just **replace these files with
+drag-to-compare **Before / After slider**. They currently use AI-generated
+sample images, marked with a small "Sample image" note. To show your real work, just **replace these files with
 your own photos, keeping the exact same file names**:
 
 | Service | Before photo | After photo |
@@ -19,6 +19,8 @@ your own photos, keeping the exact same file names**:
 Tips for great before/after shots:
 - Take both photos **from the same spot, same angle, same zoom** (landscape / horizontal).
 - Use **1200 x 800 px** (3:2 ratio) JPGs, compressed to under ~300 KB each.
+- When all sliders show your own project photos, delete the `.ba-slider::after`
+  rule at the bottom of `css/style.css` to remove the "Sample image" note.
 - Turn on the room lights and open blinds for both shots.
 
 ## Logo files (`logo/`)
