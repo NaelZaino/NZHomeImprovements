@@ -55,7 +55,7 @@ if (filterButtons.length > 0) {
                 if (filterValue === 'all' || category === filterValue) {
                     card.classList.remove('hidden');
                     // Add fade-in animation
-                    card.style.animation = 'fadeIn 0.5s ease';
+                    card.style.animation = 'fadeIn 0.5s ease forwards';
                 } else {
                     card.classList.add('hidden');
                 }

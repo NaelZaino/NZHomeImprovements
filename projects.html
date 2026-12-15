@@ -3,12 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="View our portfolio of completed kitchen, bathroom, and home remodeling projects.">
+    <meta name="description" content="See real photos of our recent renovation, flooring, carpentry, kitchen and bath, and outdoor projects.">
     <title>Our Projects | NZ Home Improvement & Remodeling</title>
     <link rel="icon" type="image/png" href="images/logo/favicon.png">
     <link rel="apple-touch-icon" href="images/logo/apple-touch-icon.png">
     <meta name="theme-color" content="#0b2a4a">
-    <link rel="stylesheet" href="css/style.css?v=20261207b">
+    <link rel="stylesheet" href="css/style.css?v=20261215a">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
@@ -43,7 +43,7 @@
     <section class="page-header">
         <div class="container">
             <h1>Our Projects</h1>
-            <p>See the quality of our work in these completed projects</p>
+            <p>Real photos from our recent work</p>
         </div>
     </section>
 
@@ -52,12 +52,148 @@
         <div class="container">
             
             <div class="projects-intro">
-                <p>Browse through our portfolio of completed home improvement projects. From kitchen and bathroom remodeling to complete home renovations, we take pride in delivering exceptional results for our clients.</p>
+                <p>Take a look at some of our recent projects, from built-in shelving and flooring to wall restoration and outdoor work. Some are shown mid-project, so you can see the care that goes in behind the finish.</p>
             </div>
 
-            <!-- Shown until real project photos are added -->
-            <div class="add-projects-note" style="text-align: center;">
-                <p style="margin: 0;"><strong>Project photos coming soon.</strong></p>
+            <!-- Filter Buttons -->
+            <div class="project-filters">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="renovation">Renovations</button>
+                <button class="filter-btn" data-filter="kitchen-bath">Kitchens &amp; Baths</button>
+                <button class="filter-btn" data-filter="flooring">Flooring</button>
+                <button class="filter-btn" data-filter="carpentry">Carpentry &amp; Built-Ins</button>
+                <button class="filter-btn" data-filter="outdoor">Outdoor</button>
+            </div>
+
+            <!-- Projects Grid -->
+            <div class="projects-grid">
+
+                <div class="project-card" data-category="renovation">
+                    <div class="project-image project-photo pair-stacked">
+                        <figure><img src="images/projects/living-area-before.jpg" alt="Living area wall restoration - before" width="1000" height="460" loading="lazy"><figcaption>Before</figcaption></figure>
+                        <figure><img src="images/projects/living-area-progress.jpg" alt="Living area wall restoration - in progress" width="1000" height="460" loading="lazy"><figcaption>In progress</figcaption></figure>
+                    </div>
+                    <div class="project-info">
+                        <h3>Living Area Wall Restoration</h3>
+                        <p class="project-type">Home Renovation</p>
+                        <p>Cracked plaster and exposed lath repaired around two wide openings, with the walls skim-coated smooth and ready for paint.</p>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="carpentry">
+                    <div class="project-image project-photo pair-side">
+                        <figure><img src="images/projects/pantry-shelves-progress.jpg" alt="Custom pantry shelving - in progress" width="600" height="1000" loading="lazy"><figcaption>In progress</figcaption></figure>
+                        <figure><img src="images/projects/pantry-shelves-after.jpg" alt="Custom pantry shelving - after" width="600" height="1000" loading="lazy"><figcaption>After</figcaption></figure>
+                    </div>
+                    <div class="project-info">
+                        <h3>Custom Pantry Shelving</h3>
+                        <p class="project-type">Carpentry &amp; Built-Ins</p>
+                        <p>Deep built-in shelves fitted wall to wall on solid wood supports, finished in clean white.</p>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="outdoor">
+                    <div class="project-image project-photo">
+                        <img src="images/projects/deck-picket-fence.jpg" alt="White picket fence enclosing a sitting area on a wood deck" width="1000" height="833" loading="lazy">
+                    </div>
+                    <div class="project-info">
+                        <h3>Deck Picket Fence &amp; Sitting Area</h3>
+                        <p class="project-type">Outdoor Projects</p>
+                        <p>White picket fencing with capped posts creates a cozy, enclosed sitting area on an elevated deck.</p>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="renovation">
+                    <div class="project-image project-photo pair-stacked">
+                        <figure><img src="images/projects/front-entry-before.jpg" alt="Front entry door and wall rebuild - before" width="1000" height="460" loading="lazy"><figcaption>Before</figcaption></figure>
+                        <figure><img src="images/projects/front-entry-progress.jpg" alt="Front entry door and wall rebuild - in progress" width="1000" height="460" loading="lazy"><figcaption>In progress</figcaption></figure>
+                    </div>
+                    <div class="project-info">
+                        <h3>Front Entry Door &amp; Wall Rebuild</h3>
+                        <p class="project-type">Home Renovation</p>
+                        <p>Entry wall opened to the studs, new framing added, and a new front door with a decorative glass window installed.</p>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="flooring">
+                    <div class="project-image project-photo">
+                        <img src="images/projects/plank-flooring.jpg" alt="Wood-look plank flooring in a sunlit room" width="1000" height="833" loading="lazy">
+                    </div>
+                    <div class="project-info">
+                        <h3>Wood-Look Plank Flooring</h3>
+                        <p class="project-type">Flooring Installation</p>
+                        <p>Wide wood-look planks laid in a staggered pattern, with clean lines along the baseboards.</p>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="kitchen-bath">
+                    <div class="project-image project-photo pair-side">
+                        <figure><img src="images/projects/cabinet-shelves-progress.jpg" alt="Kitchen cabinet shelving - in progress" width="600" height="1000" loading="lazy"><figcaption>In progress</figcaption></figure>
+                        <figure><img src="images/projects/cabinet-shelves-after.jpg" alt="Kitchen cabinet shelving - after" width="600" height="1000" loading="lazy"><figcaption>After</figcaption></figure>
+                    </div>
+                    <div class="project-info">
+                        <h3>Kitchen Cabinet Shelving</h3>
+                        <p class="project-type">Kitchens &amp; Baths</p>
+                        <p>New shelves built into a deep kitchen cabinet, turning open space into organized pantry storage.</p>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="kitchen-bath">
+                    <div class="project-image project-photo">
+                        <img src="images/projects/oak-vanity.jpg" alt="Refinished oak bathroom vanity with metal knobs" width="1000" height="833" loading="lazy">
+                    </div>
+                    <div class="project-info">
+                        <h3>Oak Vanity Refinishing</h3>
+                        <p class="project-type">Kitchens &amp; Baths</p>
+                        <p>Oak bathroom vanity with a rich, dark finish that brings out the grain, paired with satin metal knobs.</p>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="carpentry">
+                    <div class="project-image project-photo pair-side">
+                        <figure><img src="images/projects/closet-before.jpg" alt="Built-in closet - before" width="600" height="1000" loading="lazy"><figcaption>Before</figcaption></figure>
+                        <figure><img src="images/projects/closet-after.jpg" alt="Built-in closet - after" width="600" height="1000" loading="lazy"><figcaption>After</figcaption></figure>
+                    </div>
+                    <div class="project-info">
+                        <h3>Built-In Closet</h3>
+                        <p class="project-type">Carpentry &amp; Built-Ins</p>
+                        <p>An unused corner converted into a closet with a hanging rod, upper shelf, and folding door.</p>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="flooring">
+                    <div class="project-image project-photo">
+                        <img src="images/projects/raised-floor-framing.jpg" alt="Wood joists framing a raised floor over tile" width="1000" height="833" loading="lazy">
+                    </div>
+                    <div class="project-info">
+                        <h3>Raised Floor Framing</h3>
+                        <p class="project-type">Flooring Installation</p>
+                        <p>New wood joists secured with metal hangers over existing tile to create a solid, raised floor.</p>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="carpentry">
+                    <div class="project-image project-photo">
+                        <img src="images/projects/staircase.jpg" alt="New wood stair treads and risers under construction" width="1000" height="833" loading="lazy">
+                    </div>
+                    <div class="project-info">
+                        <h3>Interior Staircase Build</h3>
+                        <p class="project-type">Carpentry &amp; Built-Ins</p>
+                        <p>Solid wood treads and risers cut and fitted for a narrow interior stairway.</p>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="outdoor">
+                    <div class="project-image project-photo">
+                        <img src="images/projects/yard-grading.jpg" alt="Graded soil and wood forms beside a home" width="1000" height="833" loading="lazy">
+                    </div>
+                    <div class="project-info">
+                        <h3>Yard Grading &amp; Formwork</h3>
+                        <p class="project-type">Outdoor Projects</p>
+                        <p>Ground leveled and compacted alongside the home, with wood forms set along the new edge.</p>
+                    </div>
+                </div>
+
             </div>
 
         </div>
@@ -107,6 +243,6 @@
         </div>
     </footer>
 
-    <script src="js/script.js?v=20261207b"></script>
+    <script src="js/script.js?v=20261215a"></script>
 </body>
 </html>
