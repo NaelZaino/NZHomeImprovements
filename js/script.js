@@ -99,35 +99,53 @@ if (contactForm) {
             return;
         }
         
-        // Here you would typically send the form data to a server
-        // For now, we'll simulate a successful submission
-        
-        // Show loading state
         const submitButton = contactForm.querySelector('button[type="submit"]');
         const originalButtonText = submitButton.textContent;
         submitButton.textContent = 'Sending...';
         submitButton.disabled = true;
-        
-        // Simulate server request
-        setTimeout(() => {
-            // Show success message
-            showMessage('Thank you! Your request has been received. We\'ll contact you within 24 hours.', 'success');
-            
-            // Reset form
+
+        // Emails the request to the business inbox through FormSubmit (formsubmit.co)
+        const chosen = function(id) {
+            const select = document.getElementById(id);
+            return select.value ? select.options[select.selectedIndex].text : 'Not given';
+        };
+
+        fetch('https://formsubmit.co/ajax/info@nzhomeimprovements.com', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+            body: JSON.stringify({
+                _subject: 'Estimate request from ' + formData.firstName + ' ' + formData.lastName,
+                _template: 'table',
+                _honey: contactForm.elements._honey.value,
+                name: formData.firstName + ' ' + formData.lastName,
+                email: formData.email,
+                phone: formData.phone,
+                'Property address': formData.address || 'Not given',
+                'Type of service': chosen('serviceType'),
+                'Project details': formData.projectDetails,
+                'Estimated budget': chosen('budget'),
+                'Start time': chosen('timeline')
+            })
+        }).then(function(response) {
+            return response.json().then(function(result) {
+                if (!response.ok || String(result.success) !== 'true') {
+                    throw new Error(result.message || 'Form was not sent');
+                }
+            });
+        }).then(function() {
+            showMessage('Thank you! Your request has been sent. We\'ll contact you within 24 hours.', 'success');
             contactForm.reset();
-            
-            // Reset button
+        }).catch(function(error) {
+            // Never tell a customer it was sent when it was not. Keep what they typed.
+            console.error('Contact form:', error.message);
+            formMessage.textContent = 'Sorry, your request did not go through. Please call (562) 685-1969 or email info@nzhomeimprovements.com.';
+            formMessage.className = 'form-message error';
+            formMessage.style.display = 'block';
+            formMessage.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        }).finally(function() {
             submitButton.textContent = originalButtonText;
             submitButton.disabled = false;
-            
-            // Log form data to console (for demonstration)
-            console.log('Form submitted with data:', formData);
-            
-            // In a real application, you would send this data to your server or email service
-            // Example using mailto (opens user's email client):
-            // window.location.href = `mailto:info@nzhomeimprovements.com?subject=Estimate Request from ${formData.firstName} ${formData.lastName}&body=${encodeURIComponent(JSON.stringify(formData, null, 2))}`;
-            
-        }, 1500);
+        });
     });
 }
 
