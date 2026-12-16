@@ -110,6 +110,14 @@ if (contactForm) {
             return select.value ? select.options[select.selectedIndex].text : 'Not given';
         };
 
+        // The email service can be slow, so ask customers to wait
+        formMessage.style.display = 'none';
+        const slowNotice = setTimeout(function() {
+            formMessage.textContent = 'Still sending. This can take a minute or two, so please keep this page open.';
+            formMessage.className = 'form-message waiting';
+            formMessage.style.display = 'block';
+        }, 4000);
+
         fetch('https://formsubmit.co/ajax/info@nzhomeimprovements.com', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
@@ -126,6 +134,8 @@ if (contactForm) {
                 'Estimated budget': chosen('budget'),
                 'Start time': chosen('timeline')
             })
+        }).finally(function() {
+            clearTimeout(slowNotice);
         }).then(function(response) {
             return response.json().then(function(result) {
                 if (!response.ok || String(result.success) !== 'true') {
