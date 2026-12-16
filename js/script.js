@@ -310,3 +310,95 @@ document.querySelectorAll('.ba-slider').forEach(function(slider) {
     }
     Promise.all(images.map(im => im.decode().catch(() => {}))).then(play);
 })();
+
+// Project photo galleries: each project card opens its photos full screen
+(function() {
+    const cards = document.querySelectorAll('.project-card[data-photos]');
+    if (!cards.length || !window.HTMLDialogElement) return;
+
+    const dialog = document.createElement('dialog');
+    dialog.className = 'gallery';
+    dialog.setAttribute('aria-labelledby', 'galleryTitle');
+    dialog.innerHTML =
+        '<div class="gallery-head"><h2 class="gallery-title" id="galleryTitle"></h2>' +
+        '<button type="button" class="gallery-close" aria-label="Close photos">&times;</button></div>' +
+        '<div class="gallery-stage"><img alt="">' +
+        '<button type="button" class="gallery-prev" aria-label="Previous photo">&lsaquo;</button>' +
+        '<button type="button" class="gallery-next" aria-label="Next photo">&rsaquo;</button></div>' +
+        '<p class="gallery-text" aria-live="polite"><span class="gallery-label"></span>' +
+        '<span class="gallery-caption"></span><span class="gallery-count"></span></p>' +
+        '<div class="gallery-thumbs"></div>';
+    document.body.appendChild(dialog);
+
+    const find = function(name) { return dialog.querySelector('.gallery-' + name); };
+    const image = dialog.querySelector('.gallery-stage img');
+    const thumbs = find('thumbs');
+    let photos = [];
+    let current = 0;
+
+    function show(index) {
+        current = (index + photos.length) % photos.length;
+        const photo = photos[current];
+        image.src = photo.src;
+        image.alt = photo.caption;
+        find('label').textContent = photo.stage;
+        find('label').hidden = !photo.stage;
+        find('caption').textContent = photo.caption;
+        find('count').textContent = (current + 1) + ' of ' + photos.length;
+        Array.from(thumbs.children).forEach(function(thumb, i) {
+            thumb.setAttribute('aria-current', i === current);
+            if (i === current) thumb.scrollIntoView({ block: 'nearest', inline: 'center' });
+        });
+    }
+
+    function open(card, index) {
+        photos = JSON.parse(card.dataset.photos);
+        find('title').textContent = card.dataset.title;
+        thumbs.textContent = '';
+        photos.forEach(function(photo, i) {
+            const thumb = document.createElement('button');
+            const picture = document.createElement('img');
+            thumb.type = 'button';
+            thumb.setAttribute('aria-label', 'Photo ' + (i + 1) + ': ' + photo.caption);
+            picture.src = photo.src;
+            picture.alt = '';
+            thumb.append(picture, photo.stage);
+            thumb.addEventListener('click', function() { show(i); });
+            thumbs.appendChild(thumb);
+        });
+        const single = photos.length < 2;
+        thumbs.hidden = find('prev').hidden = find('next').hidden = find('count').hidden = single;
+        dialog.showModal();
+        document.documentElement.style.overflow = 'hidden';
+        show(index);
+    }
+
+    cards.forEach(function(card) {
+        card.querySelector('.gallery-open').addEventListener('click', function() { open(card, 0); });
+        card.querySelectorAll('figure').forEach(function(figure) {
+            figure.addEventListener('click', function() { open(card, Number(figure.dataset.index)); });
+        });
+    });
+
+    find('close').addEventListener('click', function() { dialog.close(); });
+    find('prev').addEventListener('click', function() { show(current - 1); });
+    find('next').addEventListener('click', function() { show(current + 1); });
+    dialog.addEventListener('close', function() { document.documentElement.style.overflow = ''; });
+    dialog.addEventListener('keydown', function(event) {
+        if (event.key === 'ArrowLeft') show(current - 1);
+        if (event.key === 'ArrowRight') show(current + 1);
+    });
+
+    // Swipe left or right on phones
+    let startX = null;
+    const stage = find('stage');
+    stage.addEventListener('touchstart', function(event) {
+        startX = event.touches.length === 1 ? event.touches[0].clientX : null;
+    }, { passive: true });
+    stage.addEventListener('touchend', function(event) {
+        if (startX === null || photos.length < 2) return;
+        const moved = event.changedTouches[0].clientX - startX;
+        startX = null;
+        if (Math.abs(moved) > 50) show(current + (moved < 0 ? 1 : -1));
+    }, { passive: true });
+})();

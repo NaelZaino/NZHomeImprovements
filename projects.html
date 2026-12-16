@@ -8,7 +8,7 @@
     <link rel="icon" type="image/png" href="images/logo/favicon.png">
     <link rel="apple-touch-icon" href="images/logo/apple-touch-icon.png">
     <meta name="theme-color" content="#0b2a4a">
-    <link rel="stylesheet" href="css/style.css?v=20261215a">
+    <link rel="stylesheet" href="css/style.css?v=20261215b">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
@@ -52,7 +52,7 @@
         <div class="container">
             
             <div class="projects-intro">
-                <p>Take a look at some of our recent projects, from built-in shelving and flooring to wall restoration and outdoor work. Some are shown mid-project, so you can see the care that goes in behind the finish.</p>
+                <p>Take a look at some of our recent projects, from bathroom and kitchen renovations to flooring, carpentry, and outdoor work. Open any project to see its photos, from before and in progress to after.</p>
             </div>
 
             <!-- Filter Buttons -->
@@ -60,7 +60,7 @@
                 <button class="filter-btn active" data-filter="all">All Projects</button>
                 <button class="filter-btn" data-filter="renovation">Renovations</button>
                 <button class="filter-btn" data-filter="kitchen-bath">Kitchens &amp; Baths</button>
-                <button class="filter-btn" data-filter="flooring">Flooring</button>
+                <button class="filter-btn" data-filter="flooring">Flooring &amp; Tile</button>
                 <button class="filter-btn" data-filter="carpentry">Carpentry &amp; Built-Ins</button>
                 <button class="filter-btn" data-filter="outdoor">Outdoor</button>
             </div>
@@ -68,129 +68,324 @@
             <!-- Projects Grid -->
             <div class="projects-grid">
 
-                <div class="project-card" data-category="renovation">
+                <div class="project-card" data-category="kitchen-bath" data-title="Full Bathroom Renovation" data-photos="[{&quot;src&quot;: &quot;images/projects/bathroom-before.jpg&quot;, &quot;stage&quot;: &quot;Before&quot;, &quot;caption&quot;: &quot;Original bathroom&quot;}, {&quot;src&quot;: &quot;images/projects/shower-before.jpg&quot;, &quot;stage&quot;: &quot;Before&quot;, &quot;caption&quot;: &quot;Original shower&quot;}, {&quot;src&quot;: &quot;images/projects/shower-progress.jpg&quot;, &quot;stage&quot;: &quot;In progress&quot;, &quot;caption&quot;: &quot;New shower base and wall board&quot;}, {&quot;src&quot;: &quot;images/projects/tile-wall-progress.jpg&quot;, &quot;stage&quot;: &quot;In progress&quot;, &quot;caption&quot;: &quot;Waterproofed walls, with tiling started&quot;}, {&quot;src&quot;: &quot;images/projects/bathroom-after.jpg&quot;, &quot;stage&quot;: &quot;After&quot;, &quot;caption&quot;: &quot;Finished bathroom&quot;}, {&quot;src&quot;: &quot;images/projects/shower-after.jpg&quot;, &quot;stage&quot;: &quot;After&quot;, &quot;caption&quot;: &quot;New tiled shower with sliding glass door&quot;}, {&quot;src&quot;: &quot;images/projects/bathroom-vanity-after.jpg&quot;, &quot;stage&quot;: &quot;After&quot;, &quot;caption&quot;: &quot;New vanity, mirror, and lighting&quot;}]">
+                    <div class="project-image project-photo pair-side">
+                        <figure data-index="0"><img src="images/projects/bathroom-before.jpg" alt="Full Bathroom Renovation - before: Original bathroom" width="500" height="1104" loading="lazy"><figcaption>Before</figcaption></figure>
+                        <figure data-index="4"><img src="images/projects/bathroom-after.jpg" alt="Full Bathroom Renovation - after: Finished bathroom" width="500" height="1104" loading="lazy"><figcaption>After</figcaption></figure>
+                    </div>
+                    <div class="project-info">
+                        <h3>Full Bathroom Renovation</h3>
+                        <p class="project-type">Kitchens &amp; Baths</p>
+                        <p>An older bathroom taken down and rebuilt with a new tiled shower, wood-look tile floor, vanity, lighting, and toilet.</p>
+                        <button type="button" class="gallery-open">View all 7 photos<span class="visually-hidden"> of Full Bathroom Renovation</span></button>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="kitchen-bath" data-title="Kitchen Renovation" data-photos="[{&quot;src&quot;: &quot;images/projects/kitchen-before.jpg&quot;, &quot;stage&quot;: &quot;Before&quot;, &quot;caption&quot;: &quot;Old counter removed and walls worn&quot;}, {&quot;src&quot;: &quot;images/projects/kitchen-before-2.jpg&quot;, &quot;stage&quot;: &quot;Before&quot;, &quot;caption&quot;: &quot;Sink wall before the new counter and tile&quot;}, {&quot;src&quot;: &quot;images/projects/kitchen-progress-1.jpg&quot;, &quot;stage&quot;: &quot;In progress&quot;, &quot;caption&quot;: &quot;New floor laid&quot;}, {&quot;src&quot;: &quot;images/projects/kitchen-progress-2.jpg&quot;, &quot;stage&quot;: &quot;In progress&quot;, &quot;caption&quot;: &quot;Backsplash tile going up&quot;}, {&quot;src&quot;: &quot;images/projects/kitchen-after.jpg&quot;, &quot;stage&quot;: &quot;After&quot;, &quot;caption&quot;: &quot;New countertop, sink, and tile backsplash&quot;}, {&quot;src&quot;: &quot;images/projects/kitchen-after-2.jpg&quot;, &quot;stage&quot;: &quot;After&quot;, &quot;caption&quot;: &quot;Same sink wall with the new counter, sink, and tile&quot;}]">
                     <div class="project-image project-photo pair-stacked">
-                        <figure><img src="images/projects/living-area-before.jpg" alt="Living area wall restoration - before" width="1000" height="460" loading="lazy"><figcaption>Before</figcaption></figure>
-                        <figure><img src="images/projects/living-area-progress.jpg" alt="Living area wall restoration - in progress" width="1000" height="460" loading="lazy"><figcaption>In progress</figcaption></figure>
+                        <figure data-index="1"><img src="images/projects/kitchen-before-2.jpg" alt="Kitchen Renovation - before: Sink wall before the new counter and tile" width="1180" height="552" loading="lazy"><figcaption>Before</figcaption></figure>
+                        <figure data-index="5"><img src="images/projects/kitchen-after-2.jpg" alt="Kitchen Renovation - after: Same sink wall with the new counter, sink, and tile" width="1180" height="552" loading="lazy"><figcaption>After</figcaption></figure>
+                    </div>
+                    <div class="project-info">
+                        <h3>Kitchen Renovation</h3>
+                        <p class="project-type">Kitchens &amp; Baths</p>
+                        <p>A worn kitchen updated with a new floor, countertop, sink, faucet, and full tile backsplash.</p>
+                        <button type="button" class="gallery-open">View all 6 photos<span class="visually-hidden"> of Kitchen Renovation</span></button>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="renovation" data-title="Garage Conversion to Living Space" data-photos="[{&quot;src&quot;: &quot;images/projects/garage-before.jpg&quot;, &quot;stage&quot;: &quot;Before&quot;, &quot;caption&quot;: &quot;Original garage&quot;}, {&quot;src&quot;: &quot;images/projects/garage-before-2.jpg&quot;, &quot;stage&quot;: &quot;Before&quot;, &quot;caption&quot;: &quot;Garage before the conversion&quot;}, {&quot;src&quot;: &quot;images/projects/garage-progress-2.jpg&quot;, &quot;stage&quot;: &quot;In progress&quot;, &quot;caption&quot;: &quot;Framing inside the garage&quot;}, {&quot;src&quot;: &quot;images/projects/garage-progress-3.jpg&quot;, &quot;stage&quot;: &quot;In progress&quot;, &quot;caption&quot;: &quot;New wall built where the garage door was&quot;}, {&quot;src&quot;: &quot;images/projects/garage-after.jpg&quot;, &quot;stage&quot;: &quot;After&quot;, &quot;caption&quot;: &quot;Finished living space, from the same angle&quot;}]">
+                    <div class="project-image project-photo pair-stacked">
+                        <figure data-index="1"><img src="images/projects/garage-before-2.jpg" alt="Garage Conversion to Living Space - before: Garage before the conversion" width="978" height="455" loading="lazy"><figcaption>Before</figcaption></figure>
+                        <figure data-index="4"><img src="images/projects/garage-after.jpg" alt="Garage Conversion to Living Space - after: Finished living space, from the same angle" width="1193" height="552" loading="lazy"><figcaption>After</figcaption></figure>
+                    </div>
+                    <div class="project-info">
+                        <h3>Garage Conversion to Living Space</h3>
+                        <p class="project-type">Home Renovation</p>
+                        <p>A bare garage turned into a bright, finished room with new walls, lighting, and wood-look flooring.</p>
+                        <button type="button" class="gallery-open">View all 5 photos<span class="visually-hidden"> of Garage Conversion to Living Space</span></button>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="outdoor" data-title="Back Yard Upgrade" data-photos="[{&quot;src&quot;: &quot;images/projects/back-yard-before.jpg&quot;, &quot;stage&quot;: &quot;Before&quot;, &quot;caption&quot;: &quot;Dry, patchy yard&quot;}, {&quot;src&quot;: &quot;images/projects/back-yard-progress.jpg&quot;, &quot;stage&quot;: &quot;In progress&quot;, &quot;caption&quot;: &quot;Soil turned and leveled&quot;}, {&quot;src&quot;: &quot;images/projects/back-yard-after-2.jpg&quot;, &quot;stage&quot;: &quot;After&quot;, &quot;caption&quot;: &quot;New lawn and stepping stones under string lights&quot;}, {&quot;src&quot;: &quot;images/projects/back-yard-after.jpg&quot;, &quot;stage&quot;: &quot;After&quot;, &quot;caption&quot;: &quot;Finished yard with shaded seating&quot;}]">
+                    <div class="project-image project-photo pair-stacked">
+                        <figure data-index="0"><img src="images/projects/back-yard-before.jpg" alt="Back Yard Upgrade - before: Dry, patchy yard" width="1180" height="552" loading="lazy"><figcaption>Before</figcaption></figure>
+                        <figure data-index="3"><img src="images/projects/back-yard-after.jpg" alt="Back Yard Upgrade - after: Finished yard with shaded seating" width="1193" height="552" loading="lazy"><figcaption>After</figcaption></figure>
+                    </div>
+                    <div class="project-info">
+                        <h3>Back Yard Upgrade</h3>
+                        <p class="project-type">Outdoor Projects</p>
+                        <p>A dry, bare yard cleared and leveled, then turned into a green lawn with stepping stones, planting, and a shaded seating area.</p>
+                        <button type="button" class="gallery-open">View all 4 photos<span class="visually-hidden"> of Back Yard Upgrade</span></button>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="renovation" data-title="Front Entry Stucco Repair" data-photos="[{&quot;src&quot;: &quot;images/projects/entry-stucco-before.jpg&quot;, &quot;stage&quot;: &quot;Before&quot;, &quot;caption&quot;: &quot;Open lath and missing stucco around the front door&quot;}, {&quot;src&quot;: &quot;images/projects/entry-stucco-progress-1.jpg&quot;, &quot;stage&quot;: &quot;In progress&quot;, &quot;caption&quot;: &quot;Base coat scratched so the next coat grips&quot;}, {&quot;src&quot;: &quot;images/projects/entry-stucco-progress-2.jpg&quot;, &quot;stage&quot;: &quot;In progress&quot;, &quot;caption&quot;: &quot;Door opening reframed and sealed&quot;}, {&quot;src&quot;: &quot;images/projects/entry-stucco-progress-3.jpg&quot;, &quot;stage&quot;: &quot;In progress&quot;, &quot;caption&quot;: &quot;New stucco filled in around the door&quot;}, {&quot;src&quot;: &quot;images/projects/entry-stucco-after.jpg&quot;, &quot;stage&quot;: &quot;After&quot;, &quot;caption&quot;: &quot;New stucco textured to match the wall&quot;}]">
+                    <div class="project-image project-photo pair-side">
+                        <figure data-index="0"><img src="images/projects/entry-stucco-before.jpg" alt="Front Entry Stucco Repair - before: Open lath and missing stucco around the front door" width="647" height="1400" loading="lazy"><figcaption>Before</figcaption></figure>
+                        <figure data-index="4"><img src="images/projects/entry-stucco-after.jpg" alt="Front Entry Stucco Repair - after: New stucco textured to match the wall" width="647" height="1400" loading="lazy"><figcaption>After</figcaption></figure>
+                    </div>
+                    <div class="project-info">
+                        <h3>Front Entry Stucco Repair</h3>
+                        <p class="project-type">Home Renovation</p>
+                        <p>Open, exposed lath around the front door rebuilt with fresh stucco and textured to blend into the original wall.</p>
+                        <button type="button" class="gallery-open">View all 5 photos<span class="visually-hidden"> of Front Entry Stucco Repair</span></button>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="outdoor" data-title="Front Walkway Upgrade" data-photos="[{&quot;src&quot;: &quot;images/projects/walkway-before.jpg&quot;, &quot;stage&quot;: &quot;Before&quot;, &quot;caption&quot;: &quot;Old concrete path, with the edges dug out&quot;}, {&quot;src&quot;: &quot;images/projects/walkway-progress.jpg&quot;, &quot;stage&quot;: &quot;In progress&quot;, &quot;caption&quot;: &quot;Path cleaned and edging set&quot;}, {&quot;src&quot;: &quot;images/projects/walkway-after.jpg&quot;, &quot;stage&quot;: &quot;After&quot;, &quot;caption&quot;: &quot;Wood tiles, stone border, and planting&quot;}]">
+                    <div class="project-image project-photo pair-side">
+                        <figure data-index="0"><img src="images/projects/walkway-before.jpg" alt="Front Walkway Upgrade - before: Old concrete path, with the edges dug out" width="500" height="1104" loading="lazy"><figcaption>Before</figcaption></figure>
+                        <figure data-index="2"><img src="images/projects/walkway-after.jpg" alt="Front Walkway Upgrade - after: Wood tiles, stone border, and planting" width="500" height="1104" loading="lazy"><figcaption>After</figcaption></figure>
+                    </div>
+                    <div class="project-info">
+                        <h3>Front Walkway Upgrade</h3>
+                        <p class="project-type">Outdoor Projects</p>
+                        <p>A plain concrete path covered with wood deck tiles and bordered with stone, flowers, and solar lights.</p>
+                        <button type="button" class="gallery-open">View all 3 photos<span class="visually-hidden"> of Front Walkway Upgrade</span></button>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="flooring" data-title="Wall &amp; Floor Tile Installation" data-photos="[{&quot;src&quot;: &quot;images/projects/tile-wall-progress.jpg&quot;, &quot;stage&quot;: &quot;In progress&quot;, &quot;caption&quot;: &quot;Shower tile lined up with a laser level&quot;}, {&quot;src&quot;: &quot;images/projects/tile-floor-progress-1.jpg&quot;, &quot;stage&quot;: &quot;In progress&quot;, &quot;caption&quot;: &quot;Floor tile set with spacers&quot;}, {&quot;src&quot;: &quot;images/projects/tile-floor-progress-2.jpg&quot;, &quot;stage&quot;: &quot;In progress&quot;, &quot;caption&quot;: &quot;Grouting the floor&quot;}, {&quot;src&quot;: &quot;images/projects/tile-shower-after.jpg&quot;, &quot;stage&quot;: &quot;After&quot;, &quot;caption&quot;: &quot;Finished shower walls&quot;}, {&quot;src&quot;: &quot;images/projects/kitchen-after.jpg&quot;, &quot;stage&quot;: &quot;After&quot;, &quot;caption&quot;: &quot;Finished kitchen backsplash&quot;}]">
+                    <div class="project-image project-photo pair-side">
+                        <figure data-index="0"><img src="images/projects/tile-wall-progress.jpg" alt="Wall &amp; Floor Tile Installation - in progress: Shower tile lined up with a laser level" width="500" height="1104" loading="lazy"><figcaption>In progress</figcaption></figure>
+                        <figure data-index="3"><img src="images/projects/tile-shower-after.jpg" alt="Wall &amp; Floor Tile Installation - after: Finished shower walls" width="500" height="1104" loading="lazy"><figcaption>After</figcaption></figure>
+                    </div>
+                    <div class="project-info">
+                        <h3>Wall &amp; Floor Tile Installation</h3>
+                        <p class="project-type">Flooring &amp; Tile</p>
+                        <p>Shower wall tile, wood-look floor tile, and a kitchen backsplash, set level and grouted.</p>
+                        <button type="button" class="gallery-open">View all 5 photos<span class="visually-hidden"> of Wall &amp; Floor Tile Installation</span></button>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="renovation" data-title="Living Area Wall Restoration" data-photos="[{&quot;src&quot;: &quot;images/projects/living-area-before.jpg&quot;, &quot;stage&quot;: &quot;Before&quot;, &quot;caption&quot;: &quot;Cracked plaster and exposed lath at both openings&quot;}, {&quot;src&quot;: &quot;images/projects/living-area-before-2.jpg&quot;, &quot;stage&quot;: &quot;Before&quot;, &quot;caption&quot;: &quot;Damaged wall edges opened up for repair&quot;}, {&quot;src&quot;: &quot;images/projects/living-area-progress.jpg&quot;, &quot;stage&quot;: &quot;In progress&quot;, &quot;caption&quot;: &quot;Openings closed in and walls skim-coated&quot;}, {&quot;src&quot;: &quot;images/projects/living-area-progress-2.jpg&quot;, &quot;stage&quot;: &quot;In progress&quot;, &quot;caption&quot;: &quot;New drywall taped above the wide opening&quot;}, {&quot;src&quot;: &quot;images/projects/living-area-progress-3.jpg&quot;, &quot;stage&quot;: &quot;In progress&quot;, &quot;caption&quot;: &quot;Skim coat around the fireplace wall&quot;}, {&quot;src&quot;: &quot;images/projects/living-area-after.jpg&quot;, &quot;stage&quot;: &quot;After&quot;, &quot;caption&quot;: &quot;Walls smooth and painted&quot;}, {&quot;src&quot;: &quot;images/projects/living-area-after-2.jpg&quot;, &quot;stage&quot;: &quot;After&quot;, &quot;caption&quot;: &quot;New chandelier and wall lights by the fireplace&quot;}]">
+                    <div class="project-image project-photo pair-stacked">
+                        <figure data-index="4"><img src="images/projects/living-area-progress-3.jpg" alt="Living Area Wall Restoration - in progress: Skim coat around the fireplace wall" width="1400" height="647" loading="lazy"><figcaption>In progress</figcaption></figure>
+                        <figure data-index="5"><img src="images/projects/living-area-after.jpg" alt="Living Area Wall Restoration - after: Walls smooth and painted" width="1193" height="552" loading="lazy"><figcaption>After</figcaption></figure>
                     </div>
                     <div class="project-info">
                         <h3>Living Area Wall Restoration</h3>
                         <p class="project-type">Home Renovation</p>
-                        <p>Cracked plaster and exposed lath repaired around two wide openings, with the walls skim-coated smooth and ready for paint.</p>
+                        <p>Cracked plaster and exposed lath repaired around two wide openings, walls skim-coated and painted, and new lighting added.</p>
+                        <button type="button" class="gallery-open">View all 7 photos<span class="visually-hidden"> of Living Area Wall Restoration</span></button>
                     </div>
                 </div>
 
-                <div class="project-card" data-category="carpentry">
+                <div class="project-card" data-category="outdoor" data-title="Fence Installation" data-photos="[{&quot;src&quot;: &quot;images/projects/fence-wood.jpg&quot;, &quot;stage&quot;: &quot;After&quot;, &quot;caption&quot;: &quot;Wood fence panels above a block wall&quot;}, {&quot;src&quot;: &quot;images/projects/fence-vinyl.jpg&quot;, &quot;stage&quot;: &quot;After&quot;, &quot;caption&quot;: &quot;White vinyl privacy fence&quot;}]">
+                    <div class="project-image project-photo pair-stacked">
+                        <figure data-index="0"><img src="images/projects/fence-wood.jpg" alt="Fence Installation - after: Wood fence panels above a block wall" width="1193" height="552" loading="lazy"><figcaption>After</figcaption></figure>
+                        <figure data-index="1"><img src="images/projects/fence-vinyl.jpg" alt="Fence Installation - after: White vinyl privacy fence" width="1193" height="552" loading="lazy"><figcaption>After</figcaption></figure>
+                    </div>
+                    <div class="project-info">
+                        <h3>Fence Installation</h3>
+                        <p class="project-type">Outdoor Projects</p>
+                        <p>Privacy fencing in natural wood and in white vinyl, installed on top of existing block walls.</p>
+                        <button type="button" class="gallery-open">View both photos<span class="visually-hidden"> of Fence Installation</span></button>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="flooring" data-title="Wood-Look Plank Flooring" data-photos="[{&quot;src&quot;: &quot;images/projects/plank-flooring-before.jpg&quot;, &quot;stage&quot;: &quot;Before&quot;, &quot;caption&quot;: &quot;Old, worn floor&quot;}, {&quot;src&quot;: &quot;images/projects/plank-flooring-progress-2.jpg&quot;, &quot;stage&quot;: &quot;In progress&quot;, &quot;caption&quot;: &quot;New planks going down row by row&quot;}, {&quot;src&quot;: &quot;images/projects/plank-flooring-progress.jpg&quot;, &quot;stage&quot;: &quot;In progress&quot;, &quot;caption&quot;: &quot;Fitting planks around a corner&quot;}, {&quot;src&quot;: &quot;images/projects/plank-flooring-after-2.jpg&quot;, &quot;stage&quot;: &quot;After&quot;, &quot;caption&quot;: &quot;Finished floor running from room to room&quot;}, {&quot;src&quot;: &quot;images/projects/plank-flooring.jpg&quot;, &quot;stage&quot;: &quot;After&quot;, &quot;caption&quot;: &quot;Close-up of the finished planks&quot;}]">
                     <div class="project-image project-photo pair-side">
-                        <figure><img src="images/projects/pantry-shelves-progress.jpg" alt="Custom pantry shelving - in progress" width="600" height="1000" loading="lazy"><figcaption>In progress</figcaption></figure>
-                        <figure><img src="images/projects/pantry-shelves-after.jpg" alt="Custom pantry shelving - after" width="600" height="1000" loading="lazy"><figcaption>After</figcaption></figure>
+                        <figure data-index="1"><img src="images/projects/plank-flooring-progress-2.jpg" alt="Wood-Look Plank Flooring - in progress: New planks going down row by row" width="500" height="1104" loading="lazy"><figcaption>In progress</figcaption></figure>
+                        <figure data-index="3"><img src="images/projects/plank-flooring-after-2.jpg" alt="Wood-Look Plank Flooring - after: Finished floor running from room to room" width="500" height="1104" loading="lazy"><figcaption>After</figcaption></figure>
+                    </div>
+                    <div class="project-info">
+                        <h3>Wood-Look Plank Flooring</h3>
+                        <p class="project-type">Flooring &amp; Tile</p>
+                        <p>New wood-look planks laid in a staggered pattern through several rooms, with clean lines along the baseboards.</p>
+                        <button type="button" class="gallery-open">View all 5 photos<span class="visually-hidden"> of Wood-Look Plank Flooring</span></button>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="carpentry" data-title="Interior Staircase Build" data-photos="[{&quot;src&quot;: &quot;images/projects/staircase-progress.jpg&quot;, &quot;stage&quot;: &quot;In progress&quot;, &quot;caption&quot;: &quot;Stair frame going in&quot;}, {&quot;src&quot;: &quot;images/projects/staircase.jpg&quot;, &quot;stage&quot;: &quot;In progress&quot;, &quot;caption&quot;: &quot;New treads and risers&quot;}, {&quot;src&quot;: &quot;images/projects/staircase-after.jpg&quot;, &quot;stage&quot;: &quot;After&quot;, &quot;caption&quot;: &quot;Stained treads, white risers, and handrail&quot;}]">
+                    <div class="project-image project-photo pair-side">
+                        <figure data-index="0"><img src="images/projects/staircase-progress.jpg" alt="Interior Staircase Build - in progress: Stair frame going in" width="500" height="1104" loading="lazy"><figcaption>In progress</figcaption></figure>
+                        <figure data-index="2"><img src="images/projects/staircase-after.jpg" alt="Interior Staircase Build - after: Stained treads, white risers, and handrail" width="500" height="1104" loading="lazy"><figcaption>After</figcaption></figure>
+                    </div>
+                    <div class="project-info">
+                        <h3>Interior Staircase Build</h3>
+                        <p class="project-type">Carpentry &amp; Built-Ins</p>
+                        <p>Solid wood stairs framed and fitted in a narrow stairway, then finished with stained treads and a handrail.</p>
+                        <button type="button" class="gallery-open">View all 3 photos<span class="visually-hidden"> of Interior Staircase Build</span></button>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="renovation" data-title="Front Entry Door &amp; Wall Rebuild" data-photos="[{&quot;src&quot;: &quot;images/projects/front-entry-before.jpg&quot;, &quot;stage&quot;: &quot;Before&quot;, &quot;caption&quot;: &quot;Entry wall opened to the studs&quot;}, {&quot;src&quot;: &quot;images/projects/front-entry-progress-2.jpg&quot;, &quot;stage&quot;: &quot;In progress&quot;, &quot;caption&quot;: &quot;New framing around the door opening&quot;}, {&quot;src&quot;: &quot;images/projects/front-entry-progress.jpg&quot;, &quot;stage&quot;: &quot;In progress&quot;, &quot;caption&quot;: &quot;New door in and drywall going up&quot;}, {&quot;src&quot;: &quot;images/projects/front-entry-progress-3.jpg&quot;, &quot;stage&quot;: &quot;In progress&quot;, &quot;caption&quot;: &quot;New door with decorative glass window&quot;}, {&quot;src&quot;: &quot;images/projects/front-entry-after.jpg&quot;, &quot;stage&quot;: &quot;After&quot;, &quot;caption&quot;: &quot;Finished wall and new front door&quot;}]">
+                    <div class="project-image project-photo pair-stacked">
+                        <figure data-index="0"><img src="images/projects/front-entry-before.jpg" alt="Front Entry Door &amp; Wall Rebuild - before: Entry wall opened to the studs" width="1000" height="460" loading="lazy"><figcaption>Before</figcaption></figure>
+                        <figure data-index="4"><img src="images/projects/front-entry-after.jpg" alt="Front Entry Door &amp; Wall Rebuild - after: Finished wall and new front door" width="1193" height="552" loading="lazy"><figcaption>After</figcaption></figure>
+                    </div>
+                    <div class="project-info">
+                        <h3>Front Entry Door &amp; Wall Rebuild</h3>
+                        <p class="project-type">Home Renovation</p>
+                        <p>Entry wall opened to the studs and reframed, with a new front door, then closed in, smoothed, and painted.</p>
+                        <button type="button" class="gallery-open">View all 5 photos<span class="visually-hidden"> of Front Entry Door &amp; Wall Rebuild</span></button>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="kitchen-bath" data-title="New Bathroom in a Garage" data-photos="[{&quot;src&quot;: &quot;images/projects/garage-bath-progress.jpg&quot;, &quot;stage&quot;: &quot;In progress&quot;, &quot;caption&quot;: &quot;Shower in and drywall patched&quot;}, {&quot;src&quot;: &quot;images/projects/garage-bath-shower.jpg&quot;, &quot;stage&quot;: &quot;In progress&quot;, &quot;caption&quot;: &quot;Walls painted around the shower&quot;}, {&quot;src&quot;: &quot;images/projects/garage-bath-after.jpg&quot;, &quot;stage&quot;: &quot;After&quot;, &quot;caption&quot;: &quot;Finished vanity and toilet&quot;}]">
+                    <div class="project-image project-photo pair-side">
+                        <figure data-index="0"><img src="images/projects/garage-bath-progress.jpg" alt="New Bathroom in a Garage - in progress: Shower in and drywall patched" width="500" height="1104" loading="lazy"><figcaption>In progress</figcaption></figure>
+                        <figure data-index="2"><img src="images/projects/garage-bath-after.jpg" alt="New Bathroom in a Garage - after: Finished vanity and toilet" width="500" height="1104" loading="lazy"><figcaption>After</figcaption></figure>
+                    </div>
+                    <div class="project-info">
+                        <h3>New Bathroom in a Garage</h3>
+                        <p class="project-type">Kitchens &amp; Baths</p>
+                        <p>A complete bathroom built inside a converted garage, with a walk-in shower, grab bars, vanity, and toilet.</p>
+                        <button type="button" class="gallery-open">View all 3 photos<span class="visually-hidden"> of New Bathroom in a Garage</span></button>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="carpentry" data-title="Exterior Door Replacement" data-photos="[{&quot;src&quot;: &quot;images/projects/exterior-door-before.jpg&quot;, &quot;stage&quot;: &quot;Before&quot;, &quot;caption&quot;: &quot;Opening with the old door removed&quot;}, {&quot;src&quot;: &quot;images/projects/exterior-door-progress.jpg&quot;, &quot;stage&quot;: &quot;In progress&quot;, &quot;caption&quot;: &quot;New frame and threshold in place&quot;}, {&quot;src&quot;: &quot;images/projects/exterior-door-after.jpg&quot;, &quot;stage&quot;: &quot;After&quot;, &quot;caption&quot;: &quot;New door installed&quot;}]">
+                    <div class="project-image project-photo pair-side">
+                        <figure data-index="0"><img src="images/projects/exterior-door-before.jpg" alt="Exterior Door Replacement - before: Opening with the old door removed" width="500" height="1104" loading="lazy"><figcaption>Before</figcaption></figure>
+                        <figure data-index="2"><img src="images/projects/exterior-door-after.jpg" alt="Exterior Door Replacement - after: New door installed" width="500" height="1104" loading="lazy"><figcaption>After</figcaption></figure>
+                    </div>
+                    <div class="project-info">
+                        <h3>Exterior Door Replacement</h3>
+                        <p class="project-type">Carpentry &amp; Built-Ins</p>
+                        <p>Old door and frame taken out, and a new exterior door with a window fitted, trimmed, and sealed.</p>
+                        <button type="button" class="gallery-open">View all 3 photos<span class="visually-hidden"> of Exterior Door Replacement</span></button>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="carpentry" data-title="Custom Pantry Shelving" data-photos="[{&quot;src&quot;: &quot;images/projects/pantry-shelves-floor.jpg&quot;, &quot;stage&quot;: &quot;In progress&quot;, &quot;caption&quot;: &quot;New plank floor laid first&quot;}, {&quot;src&quot;: &quot;images/projects/pantry-shelves-progress.jpg&quot;, &quot;stage&quot;: &quot;In progress&quot;, &quot;caption&quot;: &quot;Wood supports fixed to the walls&quot;}, {&quot;src&quot;: &quot;images/projects/pantry-shelves-progress-2.jpg&quot;, &quot;stage&quot;: &quot;In progress&quot;, &quot;caption&quot;: &quot;Shelf frames built and painted&quot;}, {&quot;src&quot;: &quot;images/projects/pantry-shelves-after.jpg&quot;, &quot;stage&quot;: &quot;After&quot;, &quot;caption&quot;: &quot;Finished shelves&quot;}, {&quot;src&quot;: &quot;images/projects/pantry-shelves-after-2.jpg&quot;, &quot;stage&quot;: &quot;After&quot;, &quot;caption&quot;: &quot;Shelves wrap around the corner&quot;}]">
+                    <div class="project-image project-photo pair-side">
+                        <figure data-index="1"><img src="images/projects/pantry-shelves-progress.jpg" alt="Custom Pantry Shelving - in progress: Wood supports fixed to the walls" width="600" height="1000" loading="lazy"><figcaption>In progress</figcaption></figure>
+                        <figure data-index="3"><img src="images/projects/pantry-shelves-after.jpg" alt="Custom Pantry Shelving - after: Finished shelves" width="600" height="1000" loading="lazy"><figcaption>After</figcaption></figure>
                     </div>
                     <div class="project-info">
                         <h3>Custom Pantry Shelving</h3>
                         <p class="project-type">Carpentry &amp; Built-Ins</p>
                         <p>Deep built-in shelves fitted wall to wall on solid wood supports, finished in clean white.</p>
+                        <button type="button" class="gallery-open">View all 5 photos<span class="visually-hidden"> of Custom Pantry Shelving</span></button>
                     </div>
                 </div>
 
-                <div class="project-card" data-category="outdoor">
+                <div class="project-card" data-category="outdoor" data-title="Deck Picket Fence &amp; Sitting Area" data-photos="[{&quot;src&quot;: &quot;images/projects/deck-picket-progress.jpg&quot;, &quot;stage&quot;: &quot;In progress&quot;, &quot;caption&quot;: &quot;Panels and posts lined up with a laser level&quot;}, {&quot;src&quot;: &quot;images/projects/deck-picket-fence.jpg&quot;, &quot;stage&quot;: &quot;After&quot;, &quot;caption&quot;: &quot;Finished sitting area&quot;}, {&quot;src&quot;: &quot;images/projects/deck-picket-after-2.jpg&quot;, &quot;stage&quot;: &quot;After&quot;, &quot;caption&quot;: &quot;View from inside&quot;}]">
                     <div class="project-image project-photo">
-                        <img src="images/projects/deck-picket-fence.jpg" alt="White picket fence enclosing a sitting area on a wood deck" width="1000" height="833" loading="lazy">
+                        <figure data-index="1"><img src="images/projects/deck-picket-fence.jpg" alt="Deck Picket Fence &amp; Sitting Area - after: Finished sitting area" width="1000" height="833" loading="lazy"><figcaption>After</figcaption></figure>
                     </div>
                     <div class="project-info">
                         <h3>Deck Picket Fence &amp; Sitting Area</h3>
                         <p class="project-type">Outdoor Projects</p>
                         <p>White picket fencing with capped posts creates a cozy, enclosed sitting area on an elevated deck.</p>
+                        <button type="button" class="gallery-open">View all 3 photos<span class="visually-hidden"> of Deck Picket Fence &amp; Sitting Area</span></button>
                     </div>
                 </div>
 
-                <div class="project-card" data-category="renovation">
-                    <div class="project-image project-photo pair-stacked">
-                        <figure><img src="images/projects/front-entry-before.jpg" alt="Front entry door and wall rebuild - before" width="1000" height="460" loading="lazy"><figcaption>Before</figcaption></figure>
-                        <figure><img src="images/projects/front-entry-progress.jpg" alt="Front entry door and wall rebuild - in progress" width="1000" height="460" loading="lazy"><figcaption>In progress</figcaption></figure>
-                    </div>
-                    <div class="project-info">
-                        <h3>Front Entry Door &amp; Wall Rebuild</h3>
-                        <p class="project-type">Home Renovation</p>
-                        <p>Entry wall opened to the studs, new framing added, and a new front door with a decorative glass window installed.</p>
-                    </div>
-                </div>
-
-                <div class="project-card" data-category="flooring">
-                    <div class="project-image project-photo">
-                        <img src="images/projects/plank-flooring.jpg" alt="Wood-look plank flooring in a sunlit room" width="1000" height="833" loading="lazy">
-                    </div>
-                    <div class="project-info">
-                        <h3>Wood-Look Plank Flooring</h3>
-                        <p class="project-type">Flooring Installation</p>
-                        <p>Wide wood-look planks laid in a staggered pattern, with clean lines along the baseboards.</p>
-                    </div>
-                </div>
-
-                <div class="project-card" data-category="kitchen-bath">
+                <div class="project-card" data-category="carpentry" data-title="Built-In Closet" data-photos="[{&quot;src&quot;: &quot;images/projects/closet-before.jpg&quot;, &quot;stage&quot;: &quot;Before&quot;, &quot;caption&quot;: &quot;Unused corner&quot;}, {&quot;src&quot;: &quot;images/projects/closet-progress.jpg&quot;, &quot;stage&quot;: &quot;In progress&quot;, &quot;caption&quot;: &quot;Shelf and hanging rod installed&quot;}, {&quot;src&quot;: &quot;images/projects/closet-after.jpg&quot;, &quot;stage&quot;: &quot;After&quot;, &quot;caption&quot;: &quot;Finished closet, inside&quot;}, {&quot;src&quot;: &quot;images/projects/closet-after-2.jpg&quot;, &quot;stage&quot;: &quot;After&quot;, &quot;caption&quot;: &quot;Finished closet with folding door&quot;}]">
                     <div class="project-image project-photo pair-side">
-                        <figure><img src="images/projects/cabinet-shelves-progress.jpg" alt="Kitchen cabinet shelving - in progress" width="600" height="1000" loading="lazy"><figcaption>In progress</figcaption></figure>
-                        <figure><img src="images/projects/cabinet-shelves-after.jpg" alt="Kitchen cabinet shelving - after" width="600" height="1000" loading="lazy"><figcaption>After</figcaption></figure>
-                    </div>
-                    <div class="project-info">
-                        <h3>Kitchen Cabinet Shelving</h3>
-                        <p class="project-type">Kitchens &amp; Baths</p>
-                        <p>New shelves built into a deep kitchen cabinet, turning open space into organized pantry storage.</p>
-                    </div>
-                </div>
-
-                <div class="project-card" data-category="kitchen-bath">
-                    <div class="project-image project-photo">
-                        <img src="images/projects/oak-vanity.jpg" alt="Refinished oak bathroom vanity with metal knobs" width="1000" height="833" loading="lazy">
-                    </div>
-                    <div class="project-info">
-                        <h3>Oak Vanity Refinishing</h3>
-                        <p class="project-type">Kitchens &amp; Baths</p>
-                        <p>Oak bathroom vanity with a rich, dark finish that brings out the grain, paired with satin metal knobs.</p>
-                    </div>
-                </div>
-
-                <div class="project-card" data-category="carpentry">
-                    <div class="project-image project-photo pair-side">
-                        <figure><img src="images/projects/closet-before.jpg" alt="Built-in closet - before" width="600" height="1000" loading="lazy"><figcaption>Before</figcaption></figure>
-                        <figure><img src="images/projects/closet-after.jpg" alt="Built-in closet - after" width="600" height="1000" loading="lazy"><figcaption>After</figcaption></figure>
+                        <figure data-index="0"><img src="images/projects/closet-before.jpg" alt="Built-In Closet - before: Unused corner" width="600" height="1000" loading="lazy"><figcaption>Before</figcaption></figure>
+                        <figure data-index="3"><img src="images/projects/closet-after-2.jpg" alt="Built-In Closet - after: Finished closet with folding door" width="647" height="1400" loading="lazy"><figcaption>After</figcaption></figure>
                     </div>
                     <div class="project-info">
                         <h3>Built-In Closet</h3>
                         <p class="project-type">Carpentry &amp; Built-Ins</p>
                         <p>An unused corner converted into a closet with a hanging rod, upper shelf, and folding door.</p>
+                        <button type="button" class="gallery-open">View all 4 photos<span class="visually-hidden"> of Built-In Closet</span></button>
                     </div>
                 </div>
 
-                <div class="project-card" data-category="flooring">
-                    <div class="project-image project-photo">
-                        <img src="images/projects/raised-floor-framing.jpg" alt="Wood joists framing a raised floor over tile" width="1000" height="833" loading="lazy">
+                <div class="project-card" data-category="carpentry" data-title="Wood Entry Steps" data-photos="[{&quot;src&quot;: &quot;images/projects/entry-steps-progress.jpg&quot;, &quot;stage&quot;: &quot;In progress&quot;, &quot;caption&quot;: &quot;Step frame cut and assembled&quot;}, {&quot;src&quot;: &quot;images/projects/entry-steps-after.jpg&quot;, &quot;stage&quot;: &quot;After&quot;, &quot;caption&quot;: &quot;Finished steps&quot;}]">
+                    <div class="project-image project-photo pair-stacked">
+                        <figure data-index="0"><img src="images/projects/entry-steps-progress.jpg" alt="Wood Entry Steps - in progress: Step frame cut and assembled" width="1193" height="552" loading="lazy"><figcaption>In progress</figcaption></figure>
+                        <figure data-index="1"><img src="images/projects/entry-steps-after.jpg" alt="Wood Entry Steps - after: Finished steps" width="1193" height="552" loading="lazy"><figcaption>After</figcaption></figure>
+                    </div>
+                    <div class="project-info">
+                        <h3>Wood Entry Steps</h3>
+                        <p class="project-type">Carpentry &amp; Built-Ins</p>
+                        <p>Custom wood steps built to fit a raised doorway.</p>
+                        <button type="button" class="gallery-open">View both photos<span class="visually-hidden"> of Wood Entry Steps</span></button>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="kitchen-bath" data-title="Kitchen Cabinet Shelving" data-photos="[{&quot;src&quot;: &quot;images/projects/cabinet-shelves-progress.jpg&quot;, &quot;stage&quot;: &quot;In progress&quot;, &quot;caption&quot;: &quot;Shelf supports fitted inside the cabinet&quot;}, {&quot;src&quot;: &quot;images/projects/cabinet-shelves-after.jpg&quot;, &quot;stage&quot;: &quot;After&quot;, &quot;caption&quot;: &quot;Finished shelves&quot;}]">
+                    <div class="project-image project-photo pair-side">
+                        <figure data-index="0"><img src="images/projects/cabinet-shelves-progress.jpg" alt="Kitchen Cabinet Shelving - in progress: Shelf supports fitted inside the cabinet" width="600" height="1000" loading="lazy"><figcaption>In progress</figcaption></figure>
+                        <figure data-index="1"><img src="images/projects/cabinet-shelves-after.jpg" alt="Kitchen Cabinet Shelving - after: Finished shelves" width="600" height="1000" loading="lazy"><figcaption>After</figcaption></figure>
+                    </div>
+                    <div class="project-info">
+                        <h3>Kitchen Cabinet Shelving</h3>
+                        <p class="project-type">Kitchens &amp; Baths</p>
+                        <p>New shelves built into a deep kitchen cabinet, turning open space into organized pantry storage.</p>
+                        <button type="button" class="gallery-open">View both photos<span class="visually-hidden"> of Kitchen Cabinet Shelving</span></button>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="kitchen-bath" data-title="Small Bathroom Refresh" data-photos="[{&quot;src&quot;: &quot;images/projects/small-bath-shower.jpg&quot;, &quot;stage&quot;: &quot;In progress&quot;, &quot;caption&quot;: &quot;New shower fixtures&quot;}, {&quot;src&quot;: &quot;images/projects/small-bath-after.jpg&quot;, &quot;stage&quot;: &quot;After&quot;, &quot;caption&quot;: &quot;Vanity, mirror, and lighting&quot;}]">
+                    <div class="project-image project-photo pair-side">
+                        <figure data-index="0"><img src="images/projects/small-bath-shower.jpg" alt="Small Bathroom Refresh - in progress: New shower fixtures" width="506" height="1104" loading="lazy"><figcaption>In progress</figcaption></figure>
+                        <figure data-index="1"><img src="images/projects/small-bath-after.jpg" alt="Small Bathroom Refresh - after: Vanity, mirror, and lighting" width="506" height="1104" loading="lazy"><figcaption>After</figcaption></figure>
+                    </div>
+                    <div class="project-info">
+                        <h3>Small Bathroom Refresh</h3>
+                        <p class="project-type">Kitchens &amp; Baths</p>
+                        <p>A compact bathroom updated with a new vanity, lighting, and shower fixtures in matte black.</p>
+                        <button type="button" class="gallery-open">View both photos<span class="visually-hidden"> of Small Bathroom Refresh</span></button>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="renovation" data-title="Lower Wall Repair" data-photos="[{&quot;src&quot;: &quot;images/projects/wall-base-before-1.jpg&quot;, &quot;stage&quot;: &quot;Before&quot;, &quot;caption&quot;: &quot;Plaster failing along the baseboard&quot;}, {&quot;src&quot;: &quot;images/projects/wall-base-before-2.jpg&quot;, &quot;stage&quot;: &quot;Before&quot;, &quot;caption&quot;: &quot;Close-up of the damage&quot;}, {&quot;src&quot;: &quot;images/projects/wall-base-progress-1.jpg&quot;, &quot;stage&quot;: &quot;In progress&quot;, &quot;caption&quot;: &quot;Damaged sections cut out and sealed&quot;}, {&quot;src&quot;: &quot;images/projects/wall-base-progress-2.jpg&quot;, &quot;stage&quot;: &quot;In progress&quot;, &quot;caption&quot;: &quot;New drywall strips fitted&quot;}]">
+                    <div class="project-image project-photo pair-stacked">
+                        <figure data-index="0"><img src="images/projects/wall-base-before-1.jpg" alt="Lower Wall Repair - before: Plaster failing along the baseboard" width="1400" height="647" loading="lazy"><figcaption>Before</figcaption></figure>
+                        <figure data-index="3"><img src="images/projects/wall-base-progress-2.jpg" alt="Lower Wall Repair - in progress: New drywall strips fitted" width="647" height="1400" loading="lazy"><figcaption>In progress</figcaption></figure>
+                    </div>
+                    <div class="project-info">
+                        <h3>Lower Wall Repair</h3>
+                        <p class="project-type">Home Renovation</p>
+                        <p>Crumbling plaster along the baseboards cut out, sealed, and filled with new drywall strips.</p>
+                        <button type="button" class="gallery-open">View all 4 photos<span class="visually-hidden"> of Lower Wall Repair</span></button>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="flooring" data-title="Raised Floor Framing" data-photos="[{&quot;src&quot;: &quot;images/projects/raised-floor-before.jpg&quot;, &quot;stage&quot;: &quot;Before&quot;, &quot;caption&quot;: &quot;Original tile floor, with the new height marked on the walls&quot;}, {&quot;src&quot;: &quot;images/projects/raised-floor-framing.jpg&quot;, &quot;stage&quot;: &quot;In progress&quot;, &quot;caption&quot;: &quot;Joists set over the tile&quot;}, {&quot;src&quot;: &quot;images/projects/raised-floor-progress-1.jpg&quot;, &quot;stage&quot;: &quot;In progress&quot;, &quot;caption&quot;: &quot;Joists secured with metal hangers&quot;}, {&quot;src&quot;: &quot;images/projects/raised-floor-progress-2.jpg&quot;, &quot;stage&quot;: &quot;In progress&quot;, &quot;caption&quot;: &quot;Framing carried through the doorway&quot;}]">
+                    <div class="project-image project-photo pair-side">
+                        <figure data-index="0"><img src="images/projects/raised-floor-before.jpg" alt="Raised Floor Framing - before: Original tile floor, with the new height marked on the walls" width="1400" height="647" loading="lazy"><figcaption>Before</figcaption></figure>
+                        <figure data-index="2"><img src="images/projects/raised-floor-progress-1.jpg" alt="Raised Floor Framing - in progress: Joists secured with metal hangers" width="647" height="1400" loading="lazy"><figcaption>In progress</figcaption></figure>
                     </div>
                     <div class="project-info">
                         <h3>Raised Floor Framing</h3>
-                        <p class="project-type">Flooring Installation</p>
+                        <p class="project-type">Flooring &amp; Tile</p>
                         <p>New wood joists secured with metal hangers over existing tile to create a solid, raised floor.</p>
+                        <button type="button" class="gallery-open">View all 4 photos<span class="visually-hidden"> of Raised Floor Framing</span></button>
                     </div>
                 </div>
 
-                <div class="project-card" data-category="carpentry">
+                <div class="project-card" data-category="kitchen-bath" data-title="Oak Vanity Refinishing" data-photos="[{&quot;src&quot;: &quot;images/projects/oak-vanity.jpg&quot;, &quot;stage&quot;: &quot;&quot;, &quot;caption&quot;: &quot;Refinished oak vanity&quot;}]">
                     <div class="project-image project-photo">
-                        <img src="images/projects/staircase.jpg" alt="New wood stair treads and risers under construction" width="1000" height="833" loading="lazy">
+                        <figure data-index="0"><img src="images/projects/oak-vanity.jpg" alt="Oak Vanity Refinishing: Refinished oak vanity" width="1000" height="833" loading="lazy"></figure>
                     </div>
                     <div class="project-info">
-                        <h3>Interior Staircase Build</h3>
-                        <p class="project-type">Carpentry &amp; Built-Ins</p>
-                        <p>Solid wood treads and risers cut and fitted for a narrow interior stairway.</p>
+                        <h3>Oak Vanity Refinishing</h3>
+                        <p class="project-type">Kitchens &amp; Baths</p>
+                        <p>Oak bathroom vanity with a rich, dark finish that brings out the grain, paired with satin metal knobs.</p>
+                        <button type="button" class="gallery-open">View photo<span class="visually-hidden"> of Oak Vanity Refinishing</span></button>
                     </div>
                 </div>
 
-                <div class="project-card" data-category="outdoor">
+                <div class="project-card" data-category="outdoor" data-title="Driveway Concrete" data-photos="[{&quot;src&quot;: &quot;images/projects/driveway-concrete-1.jpg&quot;, &quot;stage&quot;: &quot;After&quot;, &quot;caption&quot;: &quot;New concrete along the planter wall&quot;}, {&quot;src&quot;: &quot;images/projects/driveway-concrete-2.jpg&quot;, &quot;stage&quot;: &quot;After&quot;, &quot;caption&quot;: &quot;Broom-finished surface&quot;}]">
                     <div class="project-image project-photo">
-                        <img src="images/projects/yard-grading.jpg" alt="Graded soil and wood forms beside a home" width="1000" height="833" loading="lazy">
+                        <figure data-index="0"><img src="images/projects/driveway-concrete-1.jpg" alt="Driveway Concrete - after: New concrete along the planter wall" width="1193" height="552" loading="lazy"><figcaption>After</figcaption></figure>
+                    </div>
+                    <div class="project-info">
+                        <h3>Driveway Concrete</h3>
+                        <p class="project-type">Outdoor Projects</p>
+                        <p>A new strip of concrete poured and finished along the side of a driveway.</p>
+                        <button type="button" class="gallery-open">View both photos<span class="visually-hidden"> of Driveway Concrete</span></button>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="outdoor" data-title="Yard Grading &amp; Formwork" data-photos="[{&quot;src&quot;: &quot;images/projects/yard-grading-2.jpg&quot;, &quot;stage&quot;: &quot;In progress&quot;, &quot;caption&quot;: &quot;Forms set beside the garage and driveway&quot;}, {&quot;src&quot;: &quot;images/projects/yard-grading-3.jpg&quot;, &quot;stage&quot;: &quot;In progress&quot;, &quot;caption&quot;: &quot;Back yard graded&quot;}, {&quot;src&quot;: &quot;images/projects/yard-grading.jpg&quot;, &quot;stage&quot;: &quot;In progress&quot;, &quot;caption&quot;: &quot;Leveled ground beside the house&quot;}]">
+                    <div class="project-image project-photo">
+                        <figure data-index="0"><img src="images/projects/yard-grading-2.jpg" alt="Yard Grading &amp; Formwork - in progress: Forms set beside the garage and driveway" width="1400" height="654" loading="lazy"><figcaption>In progress</figcaption></figure>
                     </div>
                     <div class="project-info">
                         <h3>Yard Grading &amp; Formwork</h3>
                         <p class="project-type">Outdoor Projects</p>
                         <p>Ground leveled and compacted alongside the home, with wood forms set along the new edge.</p>
+                        <button type="button" class="gallery-open">View all 3 photos<span class="visually-hidden"> of Yard Grading &amp; Formwork</span></button>
                     </div>
                 </div>
 
@@ -243,6 +438,6 @@
         </div>
     </footer>
 
-    <script src="js/script.js?v=20261215a"></script>
+    <script src="js/script.js?v=20261215b"></script>
 </body>
 </html>
