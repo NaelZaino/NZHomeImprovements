@@ -187,7 +187,9 @@
             <!-- Application Form -->
             <div class="application-form-container">
                 <h3>Community Service Application Form</h3>
-                <form id="communityForm" class="contact-form">
+                <form id="communityForm" class="contact-form" action="https://formsubmit.co/info@nzhomeimprovements.com" method="POST">
+                    <!-- Hidden field that catches spam bots -->
+                    <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
                     <div class="form-row">
                         <div class="form-group">
                             <label for="applicantName">Full Name *</label>
@@ -249,7 +251,7 @@
                     
                     <button type="submit" class="btn btn-primary btn-large">Submit Application</button>
                     
-                    <div id="communityFormMessage" class="form-message"></div>
+                    <div id="communityFormMessage" class="form-message" role="status"></div>
                 </form>
             </div>
         </div>
@@ -465,18 +467,62 @@
                 submitButton.textContent = 'Submitting...';
                 submitButton.disabled = true;
                 
-                // Simulate submission
-                setTimeout(() => {
-                    communityFormMessage.textContent = 'Thank you for your application! We will review it and contact you within 2-3 business days.';
-                    communityFormMessage.className = 'form-message success';
+                // Emails the application to the business inbox through FormSubmit (formsubmit.co)
+                const field = function(id) {
+                    return document.getElementById(id).value.trim() || 'Not given';
+                };
+                const chosen = function(id) {
+                    const select = document.getElementById(id);
+                    return select.value ? select.options[select.selectedIndex].text : 'Not given';
+                };
+                const isEmergency = document.getElementById('urgency').value === 'emergency';
+                const application = {
+                    _subject: (isEmergency ? 'EMERGENCY - ' : '') + 'Community service application from ' + field('applicantName'),
+                    _template: 'table',
+                    _honey: communityForm.elements._honey.value,
+                    name: field('applicantName'),
+                    phone: field('applicantPhone'),
+                    'Home address': field('applicantAddress'),
+                    'Applying as': chosen('applicantType'),
+                    'Repairs needed': field('repairNeeded'),
+                    'Urgency': chosen('urgency'),
+                    'Additional information': field('additionalInfo')
+                };
+                // Email is optional on this form, so only include it when given
+                const applicantEmail = document.getElementById('applicantEmail').value.trim();
+                if (applicantEmail) {
+                    application.email = applicantEmail;
+                }
+
+                const show = function(text, type) {
+                    communityFormMessage.textContent = text;
+                    communityFormMessage.className = 'form-message ' + type;
                     communityFormMessage.style.display = 'block';
-                    
+                    communityFormMessage.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+                };
+
+                fetch('https://formsubmit.co/ajax/info@nzhomeimprovements.com', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+                    body: JSON.stringify(application)
+                }).then(function(response) {
+                    return response.json().then(function(result) {
+                        if (!response.ok || String(result.success) !== 'true') {
+                            throw new Error(result.message || 'Form was not sent');
+                        }
+                    });
+                }).then(function() {
+                    show('Thank you! Your application has been sent. We will review it and contact you within 2-3 business days.' +
+                        (isEmergency ? ' Because this is a safety hazard, please also call us now at (562) 685-1969.' : ''), 'success');
                     communityForm.reset();
+                }).catch(function(error) {
+                    // Never tell an applicant it was sent when it was not. Keep what they typed.
+                    console.error('Community form:', error.message);
+                    show('Sorry, your application did not go through. Please call (562) 685-1969 or email info@nzhomeimprovements.com.', 'error');
+                }).finally(function() {
                     submitButton.textContent = originalButtonText;
                     submitButton.disabled = false;
-                    
-                    communityFormMessage.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-                }, 1500);
+                });
             });
         }
 
