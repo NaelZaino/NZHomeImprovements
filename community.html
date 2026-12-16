@@ -187,9 +187,10 @@
             <!-- Application Form -->
             <div class="application-form-container">
                 <h3>Community Service Application Form</h3>
-                <form id="communityForm" class="contact-form" action="https://formsubmit.co/info@nzhomeimprovements.com" method="POST">
+                <form id="communityForm" class="contact-form" action="https://api.web3forms.com/submit" method="POST">
                     <!-- Hidden field that catches spam bots -->
-                    <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+                    <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
+                    <input type="hidden" name="access_key" value="92cc4bbe-95ec-4def-8c96-6c056185b755">
                     <div class="form-row">
                         <div class="form-group">
                             <label for="applicantName">Full Name *</label>
@@ -467,7 +468,7 @@
                 submitButton.textContent = 'Submitting...';
                 submitButton.disabled = true;
                 
-                // Emails the application to the business inbox through FormSubmit (formsubmit.co)
+                // Emails the application to the business inbox through Web3Forms (web3forms.com)
                 const field = function(id) {
                     return document.getElementById(id).value.trim() || 'Not given';
                 };
@@ -477,9 +478,10 @@
                 };
                 const isEmergency = document.getElementById('urgency').value === 'emergency';
                 const application = {
-                    _subject: (isEmergency ? 'EMERGENCY - ' : '') + 'Community service application from ' + field('applicantName'),
-                    _template: 'table',
-                    _honey: communityForm.elements._honey.value,
+                    access_key: communityForm.elements.access_key.value,
+                    subject: (isEmergency ? 'EMERGENCY - ' : '') + 'Community service application from ' + field('applicantName'),
+                    from_name: 'NZ Home Improvement website',
+                    botcheck: communityForm.elements.botcheck.checked,
                     name: field('applicantName'),
                     phone: field('applicantPhone'),
                     'Home address': field('applicantAddress'),
@@ -507,7 +509,7 @@
                     show('Still sending. This can take a minute or two, so please keep this page open.', 'waiting');
                 }, 4000);
 
-                fetch('https://formsubmit.co/ajax/info@nzhomeimprovements.com', {
+                fetch('https://api.web3forms.com/submit', {
                     method: 'POST',
                     headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
                     body: JSON.stringify(application)

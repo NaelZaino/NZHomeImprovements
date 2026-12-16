@@ -104,7 +104,7 @@ if (contactForm) {
         submitButton.textContent = 'Sending...';
         submitButton.disabled = true;
 
-        // Emails the request to the business inbox through FormSubmit (formsubmit.co)
+        // Emails the request to the business inbox through Web3Forms (web3forms.com)
         const chosen = function(id) {
             const select = document.getElementById(id);
             return select.value ? select.options[select.selectedIndex].text : 'Not given';
@@ -118,13 +118,14 @@ if (contactForm) {
             formMessage.style.display = 'block';
         }, 4000);
 
-        fetch('https://formsubmit.co/ajax/info@nzhomeimprovements.com', {
+        fetch('https://api.web3forms.com/submit', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
             body: JSON.stringify({
-                _subject: 'Estimate request from ' + formData.firstName + ' ' + formData.lastName,
-                _template: 'table',
-                _honey: contactForm.elements._honey.value,
+                access_key: contactForm.elements.access_key.value,
+                subject: 'Estimate request from ' + formData.firstName + ' ' + formData.lastName,
+                from_name: 'NZ Home Improvement website',
+                botcheck: contactForm.elements.botcheck.checked,
                 name: formData.firstName + ' ' + formData.lastName,
                 email: formData.email,
                 phone: formData.phone,
